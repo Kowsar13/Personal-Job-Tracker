@@ -1,0 +1,46 @@
+name: personal_job_tracker
+description: Offline-first personal job application tracker with a pixel-art personality.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0
+  path: ^1.9.0
+  path_provider: ^2.1.0
+  flutter_local_notifications: ^17.2.0
+  timezone: ^0.9.4
+  image_picker: ^1.1.0
+  share_plus: ^10.0.0
+  file_picker: ^8.0.0
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.0
+  flutter_native_splash: ^2.4.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/icon.png"
+  adaptive_icon_background: "#3B2F6B"
+  adaptive_icon_foreground: "assets/icon/icon_fg.png"
+
+flutter_native_splash:
+  color: "#3B2F6B"
+  image: assets/icon/icon_fg.png
+  android_12:
+    color: "#3B2F6B"
+    image: assets/icon/icon_fg.png
